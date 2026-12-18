@@ -1,102 +1,93 @@
-# 👋 Welcome to My Tech Universe!
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Embedded+Systems+Wizard;Robotics+Innovator;IoT+Enthusiast;PCB+Design+Maestro" alt="Typing SVG" />
-</div>
 
-<div align="center">
-  <img src="tumblr_1d24da58393e01f9b04de04e87561212_4d567767_540.webp" height="200" alt="Profile Banner" />
-</div>
+# 👋 Hey, I'm Marcos
 
----
+### Embedded Systems · Robotics · IoT · Networking
 
-## 🚀 About Me
+*Building practical tools where software meets hardware.*
 
-Hi, I'm **Marcos**, a passionate tech enthusiast specializing in **Embedded Systems**, **Robotics**, and **IoT**. I love transforming ideas into reality through intelligent circuits, smart devices, and innovative robotics. 
+<img src="tumblr_1d24da58393e01f9b04de04e87561212_4d567767_540.webp" width="520" alt="Profile banner" />
 
-
-- 🔭 **Currently working on**: on various projects like CAN sniffer, RF signals and in Embedded area (FPGA, Automotive, Reverse Engineering).
-- 🌱 **Learning**: learning programming µC on Embedded Systems and advanced ML for robotics.
-- 👯 **Open to collaborate on**: Open-source hardware and IoT projects.
-- 💬 **Ask me about**: Networking, Microcontrollers, embedded systems, PCB design, or IoT protocols.
-- 📫 **Reach me**: [Email](mailto:your.email@example.com) | [LinkedIn](https://linkedin.com/in/yourprofile)
-
-#  *"Be a MAKER, enjoy making!"*
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-  <!-- Embedded Systems -->
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,c#,java," /><br>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,qt,devto" /><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" height="30" alt="embeddedc logo" />
-  <img width="8" />
- 
-  <img width="8" />
-  <img src="https://cdn.simpleicons.org/arm/0091BD" height="30" alt="arm logo" />
-  <img width="8" />
-  <!-- Robotics -->
-  <img src="https://cdn.simpleicons.org/ros/22314E" height="30" alt="ros logo" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="30" alt="opencv logo" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="30" alt="tensorflow logo" />
-  <img width="8" />
-  <!-- IoT -->
-  <img src="https://cdn.simpleicons.org/mqtt/660066" height="30" alt="mqtt logo" />
-  <img width="8" />
- 
-  <img width="8" />
-  <!-- Cloud -->
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,nginx" /><br>
-  
-  <img width="8" />
-
-  <img width="8" />
-  
-  <img width="8" />
-  <!-- DevOps & Tools -->
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,pycharm,vim" /><br>
-  <img src="https://skillicons.dev/icons?i=cmake,django,nodejs,npm,postgresql,sqlite" /><br>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash" />
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## About me
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Y2marcos&show_icons=true&theme=radical&hide_border=true&count_private=true" height="150" alt="Stats Graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Y2marcos&layout=compact&langs_count=6&theme=radical&hide_border=true" height="150" alt="Languages Graph" />
-</div>
+I'm a maker focused on **embedded systems, robotics, and connected devices**. I enjoy taking ideas from low-level firmware and Linux systems to real-world hardware.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Y2marcos&theme=radical&hide_border=true" height="150" alt="Streak Graph" />
-</div>
+- 🔭 **Exploring:** CAN sniffing, RF signals, FPGA, automotive systems, and reverse engineering
+- 🌱 **Learning:** microcontroller programming and advanced ML for robotics
+- 🤝 **Open to:** open-source hardware and IoT collaborations
+- 💬 **Ask me about:** networking, microcontrollers, embedded systems, PCB design, and IoT protocols
+- 🧰 **Also interested in:** Yocto, robotics, and hardware experimentation
 
----
-
-## 📈 Profile Views
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/Y2marcos/count.svg" alt="Profile Views" />
-</div>
+> *“Be a MAKER, enjoy making!”*
 
 ---
 
-## 🐍 Contribution Snake
+## Recent work
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Y2marcos/Y2marcos/output/snake.svg" alt="Snake Animation" />
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [eBPF Edge Twin](https://github.com/Y2marcos/ebpf-edge-twin)
+
+An **eBPF-powered edge gateway** for SocketCAN observability, kernel drop and syscall auditing, with a deterministic digital twin for replaying system state.
+
+`Rust` `eBPF` `SocketCAN` `Digital twins`
+
+</td>
+<td width="50%" valign="top">
+
+### [Embedded Sim](https://github.com/Y2marcos/embedded-sim)
+
+A **deterministic RISC-V embedded-system simulator** with peripherals, fault injection, snapshots, replay, and reverse debugging.
+
+`Rust` `RISC-V` `Simulation` `Embedded systems`
+
+</td>
+</tr>
+</table>
 
 ---
 
-<div align="center">
-  <p><b>Thanks for visiting!</b></p>
-</div>
+## Tools & technologies
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=timeGradient&text=Below%20are%20some%20of%20my%20top%20projects&textBg=false&fontSize=30&section=footer&fontAlignY=80&animation=fadeIn"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,rust,arduino,raspberrypi,linux" alt="C, C++, Python, Rust, Arduino, Raspberry Pi, and Linux" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=ros,opencv,tensorflow,docker,aws,gcp,azure,git,github,cmake" alt="ROS, OpenCV, TensorFlow, Docker, cloud, Git, GitHub, and CMake" />
 </p>
+
+**Embedded & hardware:** Yocto, ARM, microcontrollers, FPGA, PCB design
+**Robotics & IoT:** ROS, OpenCV, MQTT, networking, sensors
+**Systems & tools:** Linux, C/C++, Python, Rust, Docker, Git
+
+---
+
+## GitHub at a glance
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Y2marcos&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=Y2marcos&layout=compact&langs_count=6&theme=radical&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=Y2marcos&theme=radical&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Y2marcos/Y2marcos/output/snake.svg" alt="Contribution activity animation" />
+</p>
+
+<p align="center">
+  <img src="https://profile-counter.glitch.me/Y2marcos/count.svg" alt="Profile views" />
+</p>
+
+<p align="center"><b>Thanks for stopping by!</b></p>
